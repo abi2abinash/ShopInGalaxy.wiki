@@ -1,1 +1,1 @@
-GIT_SSL_NO_VERIFY=true git clone https://github.com/abi2abinash/ShopInGalaxy.git
+If there comes an error message while cloning from repo,like this "SSL certificate problem: self signed certificate in certificate chain" Use command "GIT_SSL_NO_VERIFY=true git clone https://github.com/abi2abinash/ShopInGalaxy.git"
